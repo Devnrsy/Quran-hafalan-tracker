@@ -1,0 +1,179 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffffff, #b3e5fc, #a5d6a7);
+  background-size: 300% 300%;
+  animation: gradientMove 8s ease infinite;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* animasi background */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Logo Quran */
+.logo-wrapper {
+  background: radial-gradient(circle at center, #ffffff 60%, rgba(0, 0, 0, 0.05));
+  border-radius: 50%;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo-quran {
+  width: 70px;
+  height: 70px;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.3));
+}
+
+.judul {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #2e7d32;
+  margin-bottom: 25px;
+}
+
+/* Container utama */
+.tracker-container {
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffffaa;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+/* Form input */
+.hafalan-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.hafalan-form input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: #f8f9fa;
+  transition: 0.2s;
+}
+
+.hafalan-form input:focus {
+  border-color: #64b5f6;
+  box-shadow: 0 0 5px rgba(33, 150, 243, 0.3);
+  background: white;
+  outline: none;
+}
+
+.tambah-btn {
+  background: linear-gradient(135deg, #43a047, #66bb6a);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tambah-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 4px 10px rgba(67, 160, 71, 0.4);
+}
+
+/* Card hafalan */
+.hafalan-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hafalan-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Status color */
+.baru {
+  border-left: 6px solid #ffca28;
+}
+
+.murojaah {
+  border-left: 6px solid #42a5f5;
+}
+
+.lancar {
+  border-left: 6px solid #43a047;
+}
+
+/* Tombol status */
+.status-btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.status-btn:hover {
+  transform: scale(1.08);
+}
+
+.status-btn.baru {
+  background: linear-gradient(135deg, #ffb74d, #ffca28);
+  color: #333;
+}
+.status-btn.murojaah {
+  background: linear-gradient(135deg, #42a5f5, #64b5f6);
+}
+.status-btn.lancar {
+  background: linear-gradient(135deg, #43a047, #66bb6a);
+}
+
+/* Tombol hapus */
+.hapus {
+  background: linear-gradient(135deg, #ef5350, #e53935);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.hapus:hover {
+  transform: scale(1.08);
+  box-shadow: 0 3px 10px rgba(239, 83, 80, 0.4);
+}
+
+.kosong {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
